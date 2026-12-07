@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/nikol/CLionProjects/Arrays & Vectors 2/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1451~1.362\\bin\\HOSTAR~1\\arm64\\cl.exe  /nologo /TP -D_MBCS /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od -std:c++20 -MDd -RTC1 -Zi @CMakeFiles\\Arrays___Vectors_2.dir\\main.cpp.obj.modmap /FoCMakeFiles\\Arrays___Vectors_2.dir\\main.cpp.obj /FdCMakeFiles\\Arrays___Vectors_2.dir\\ /FS -c \"C:\\Users\\nikol\\CLionProjects\\Arrays & Vectors 2\\main.cpp\"",
+  "file": "C:/Users/nikol/CLionProjects/Arrays & Vectors 2/main.cpp",
+  "output": "C:/Users/nikol/CLionProjects/Arrays & Vectors 2/cmake-build-debug/CMakeFiles/Arrays___Vectors_2.dir/main.cpp.obj"
+}
+]
